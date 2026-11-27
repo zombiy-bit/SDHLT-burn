@@ -1629,4 +1629,3 @@ static void FinalizeQueuedModelPhysicsBrushes(void)
 
 	g_queued_model_physics.clear();
 }
-

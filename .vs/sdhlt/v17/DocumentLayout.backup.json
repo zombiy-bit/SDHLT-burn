@@ -3,6 +3,10 @@
   "WorkspaceRootPath": "C:\\projects\\SDHLT-burn\\",
   "Documents": [
     {
+      "AbsoluteMoniker": "D:0:0:{505681C2-3E57-300B-D330-46DD50C147D2}|sdHLCSG\\sdHLCSG.vcxproj|C:\\projects\\SDHLT-burn\\sdHLCSG\\map.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{505681C2-3E57-300B-D330-46DD50C147D2}|sdHLCSG\\sdHLCSG.vcxproj|solutionrelative:sdHLCSG\\map.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
       "AbsoluteMoniker": "D:0:0:{3B5F6C9B-1238-1ECF-14D8-01E4C3AB0EE1}|sdHLRAD\\sdHLRAD.vcxproj|C:\\projects\\SDHLT-burn\\sdHLRAD\\lightmap.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
       "RelativeMoniker": "D:0:0:{3B5F6C9B-1238-1ECF-14D8-01E4C3AB0EE1}|sdHLRAD\\sdHLRAD.vcxproj|solutionrelative:sdHLRAD\\lightmap.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
     },
@@ -23,19 +27,32 @@
             {
               "$type": "Document",
               "DocumentIndex": 0,
+              "Title": "map.cpp",
+              "DocumentMoniker": "C:\\projects\\SDHLT-burn\\sdHLCSG\\map.cpp",
+              "RelativeDocumentMoniker": "sdHLCSG\\map.cpp",
+              "ToolTip": "C:\\projects\\SDHLT-burn\\sdHLCSG\\map.cpp",
+              "RelativeToolTip": "sdHLCSG\\map.cpp",
+              "ViewState": "AgIAAD8GAAAAAAAAAAAQwF8GAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-07-07T02:06:35.493Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
               "Title": "lightmap.cpp",
               "DocumentMoniker": "C:\\projects\\SDHLT-burn\\sdHLRAD\\lightmap.cpp",
               "RelativeDocumentMoniker": "sdHLRAD\\lightmap.cpp",
               "ToolTip": "C:\\projects\\SDHLT-burn\\sdHLRAD\\lightmap.cpp",
               "RelativeToolTip": "sdHLRAD\\lightmap.cpp",
-              "ViewState": "AgIAAAcCAAAAAAAAAAAvwAkCAAAWAAAAAAAAAA==",
+              "ViewState": "AgIAAAcCAAAAAAAAAAAvwBECAAArAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
               "WhenOpened": "2026-06-22T14:41:20.548Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 1,
+              "DocumentIndex": 2,
               "Title": "brush.cpp",
               "DocumentMoniker": "C:\\projects\\SDHLT-burn\\sdHLCSG\\brush.cpp",
               "RelativeDocumentMoniker": "sdHLCSG\\brush.cpp",
